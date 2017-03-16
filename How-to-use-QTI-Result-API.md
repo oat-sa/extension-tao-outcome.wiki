@@ -17,41 +17,41 @@ The entry point is located on taoResultServer extension:
 
 This API is only available via the HTTP GET method for the moment. It has two endpoints.
 
-    - `getLatest`: requires two parameters, `testtaker uri` and `delivery uri`
-    - `getQtiResultXml`: requires two parameters, `delivery uri` and `result identifier`.
+- `getLatest`: requires two parameters, `testtaker uri` and `delivery uri`
+- `getQtiResultXml`: requires two parameters, `delivery uri` and `result identifier`.
 
 ## Response from API
 
 All responses are REST compliant.
 
-    - **200 - OK**
-        Request was correctly handled, there are some results
+- **200 - OK**
+    Request was correctly handled, there are some results
 
-    - **400 - Bad request**
-        Error on request sent to API, occurs in case of missing parameter(s) (testtaker and delivery mandatory or deliveryExecution mandatory)
-        Error message: *At least one mandatory parameter was required but found missing in your request*
+- **400 - Bad request**
+    Error on request sent to API, occurs in case of missing parameter(s) (testtaker and delivery mandatory or deliveryExecution mandatory)
+    Error message: *At least one mandatory parameter was required but found missing in your request*
 
-    - 401 - Unauthorized**
-        Supplied credentials are not valid
+- 401 - Unauthorized**
+    Supplied credentials are not valid
 
-    - **404 - Not Found**
-        Request was correctly handled, there are no result
-        Error message: *Provided parameters don't match with any delivery execution.*
+- **404 - Not Found**
+    Request was correctly handled, there are no result
+    Error message: *Provided parameters don't match with any delivery execution.*
 
-    - **405 - Method Not Allowed**
-        Used method is not allowed
+- **405 - Method Not Allowed**
+    Used method is not allowed
 
-    - **406 - Not Acceptable**
-        The request can not be accepted by the server.
+- **406 - Not Acceptable**
+    The request can not be accepted by the server.
 
-    - **500 - Internal error**
-        Should never happen
+- **500 - Internal error**
+    Should never happen
 
-### Swagger description
+## Swagger description
 
 https://oat-sa.github.io/swagger/?url=extension-tao-outcome/develop/doc/rest.json#/result
 
-Sample code
+## Sample code
 
 ```php
     // Entry point of QTI results api
