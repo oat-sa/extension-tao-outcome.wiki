@@ -31,7 +31,7 @@ All responses are REST compliant.
     Error on request sent to API, occurs in case of missing parameter(s) (testtaker and delivery mandatory or deliveryExecution mandatory)
     Error message: *At least one mandatory parameter was required but found missing in your request*
 
-- 401 - Unauthorized**
+- **401 - Unauthorized**
     Supplied credentials are not valid
 
 - **404 - Not Found**
