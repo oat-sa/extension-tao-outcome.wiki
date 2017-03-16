@@ -49,7 +49,7 @@ All responses are REST compliant.
 
 ## Swagger description
 
-https://oat-sa.github.io/swagger/?url=extension-tao-outcome/develop/doc/rest.json#/result
+https://hub.taocloud.org/restapis/tag/tao-outcome
 
 ## Sample code
 
