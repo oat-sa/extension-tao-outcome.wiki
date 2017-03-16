@@ -28,14 +28,14 @@ All responses are REST compliant.
     Request was correctly handled, there are some results
 
 - **400 - Bad request**
-    Error on request sent to API, occurs in case of missing parameter(s) (testtaker and delivery mandatory or deliveryExecution mandatory)
+    Error on request sent to API, occurs in case of missing parameter(s) (testtaker and delivery mandatory or deliveryExecution mandatory)<br>
     Error message: *At least one mandatory parameter was required but found missing in your request*
 
 - **401 - Unauthorized**
     Supplied credentials are not valid
 
 - **404 - Not Found**
-    Request was correctly handled, there are no result
+    Request was correctly handled, there are no result<br>
     Error message: *Provided parameters don't match with any delivery execution.*
 
 - **405 - Method Not Allowed**
