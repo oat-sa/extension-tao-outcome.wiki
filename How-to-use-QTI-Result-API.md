@@ -3,9 +3,6 @@ created_at: '2016-05-03'
 authors: 
     - 'Camille Moyon'
 -->
-
-How to use QTI Result API
-
 > A REST api to explore TAO results is available. All results follow the [QTI 2.1 standard](https://www.imsglobal.org/question/index.html#version2.1)
 
 * Note: requires TAO >= 3.1
